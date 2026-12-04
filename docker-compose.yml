@@ -1,0 +1,22 @@
+services:
+  api:
+    build:
+      context: ./crates/api
+    environment:
+      HIP4_API_ADDR: 0.0.0.0:8080
+      HIP4_WAREHOUSE: /data/hip4.duckdb
+      HIP4_DATASET_REVISION: ${HIP4_DATASET_REVISION:-local-snapshot}
+    volumes:
+      - ./data/warehouse:/data:ro
+    ports:
+      - "127.0.0.1:8080:8080"
+  web:
+    build:
+      context: ./apps/web
+      args:
+        API_PROXY_URL: ${API_PROXY_URL:-http://api:8080}
+    depends_on:
+      api:
+        condition: service_started
+    ports:
+      - "127.0.0.1:3000:3000"
