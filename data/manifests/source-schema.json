@@ -1,0 +1,48 @@
+{
+  "schema": {
+    "coin": "String",
+    "dex": "String",
+    "asset_class": "String",
+    "base_symbol": "String",
+    "quote_symbol": "String",
+    "price": "Decimal(precision=20, scale=10)",
+    "size": "Decimal(precision=20, scale=10)",
+    "side": "String",
+    "timestamp": "Datetime(time_unit='us', time_zone='UTC')",
+    "direction": "String",
+    "realized_pnl": "Decimal(precision=20, scale=10)",
+    "tx_hash": "String",
+    "order_id": "UInt64",
+    "trade_id": "UInt64",
+    "fee": "Decimal(precision=20, scale=10)",
+    "fee_token": "String",
+    "address": "String",
+    "crossed": "Boolean",
+    "start_position": "Decimal(precision=20, scale=10)",
+    "client_order_id": "String",
+    "builder": "String",
+    "builder_fee": "Decimal(precision=20, scale=10)",
+    "deployer_fee": "Decimal(precision=20, scale=10)",
+    "priority_gas": "Decimal(precision=20, scale=10)",
+    "twap_id": "UInt64",
+    "is_liquidation": "Boolean",
+    "liquidation_mark_px": "Decimal(precision=20, scale=10)",
+    "liquidation_method": "String",
+    "outcome_id": "UInt32",
+    "outcome_side": "String"
+  },
+  "methodology_version": "0.2.0",
+  "schema_evolution": {
+    "new_columns": [],
+    "removed_columns": []
+  },
+  "observed_direction_values": [
+    "Buy",
+    "Merge Outcome",
+    "Merge Question",
+    "Negate Outcome",
+    "Sell",
+    "Settlement",
+    "Split Outcome"
+  ]
+}

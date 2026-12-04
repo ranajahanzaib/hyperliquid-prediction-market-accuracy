@@ -1,0 +1,48 @@
+{
+  "mode": "sample",
+  "start_utc": "2026-05-01",
+  "end_utc_exclusive": "2026-06-01",
+  "dataset_revisions": {
+    "hip4_fills": "6b40203b4363771c26d4b1ecfda7dca92263e3d4",
+    "candles_1m": "6b40203b4363771c26d4b1ecfda7dca92263e3d4"
+  },
+  "source_files": {
+    "hip4_fills": [
+      "data/raw/hip4_fills/hip4_fills_2026-05.parquet"
+    ],
+    "candles_1m": [
+      "data/raw/candles_1m/candles_1m_2026-05-01.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-02.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-03.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-04.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-05.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-06.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-07.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-08.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-09.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-10.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-11.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-12.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-13.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-14.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-15.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-16.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-17.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-18.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-19.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-20.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-21.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-22.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-23.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-24.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-25.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-26.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-27.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-28.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-29.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-30.parquet",
+      "data/raw/candles_1m/candles_1m_2026-05-31.parquet"
+    ]
+  },
+  "methodology_version": "0.2.0"
+}

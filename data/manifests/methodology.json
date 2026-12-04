@@ -1,0 +1,9 @@
+{
+  "methodology_version": "0.2.0",
+  "dataset_revision": "6b40203b4363771c26d4b1ecfda7dca92263e3d4",
+  "timestamp_semantics": "timestamp physical type observed as UTC microseconds",
+  "trade_filter": "crossed = true AND direction IN ('Buy', 'Sell')",
+  "quote_symbol_use": "not used; source field does not track historical quote transition",
+  "candle_filter": "asset_class = 'outcome'",
+  "warehouse": "data/warehouse/hip4.duckdb"
+}
