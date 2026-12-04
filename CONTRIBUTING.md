@@ -1,46 +1,29 @@
-## Contributing
+# Contributing
 
-We welcome contributions of all kinds to improve this project! Here's how you can get involved:
+Bug reports, research-methodology questions, documentation improvements, and code contributions are welcome.
 
-1. **Fork the Repository**: Start by forking the repository to your GitHub account.
+## Before opening a pull request
 
-2. **Clone Your Fork**: Clone the forked repository to your local machine:
+1. Search existing issues to avoid duplicating a report or proposal.
+2. For substantial changes, open an issue to discuss the scope and research implications.
+3. Create a focused branch and keep changes limited to the proposed work.
+4. Add or update tests for behavior changes. Do not commit downloaded datasets, local warehouse files, credentials, or personal data.
+5. Run the relevant checks:
 
-   ```bash
-   git clone <repo_url>
-   cd repo_dir
+   ```sh
+   make test
+   make build
    ```
 
-3. **Create a Branch**: Create a new branch for your feature or bug fix:
+6. Update documentation when commands, data interpretation, limitations, or user-facing behavior change.
+7. Open a pull request with a concise summary, the reason for the change, and the checks you ran. Describe any checks that could not be run.
 
-   ```bash
-   git checkout -b feature-name
-   ```
+## Research and data changes
 
-4. **Make Changes**: Make your changes to the codebase. Be sure to follow existing code style and conventions.
+Keep source provenance, settlement evidence, and forecast cutoffs auditable. Do not promote an outcome to verified without the documented payout checks. Keep unavailable metadata and undefined statistics explicit; do not replace missing values with estimates or synthetic observations.
 
-5. **Commit Changes**: Commit your changes with a clear and descriptive message:
+Use clear commit and pull request titles. Include no credentials, API keys, or private data in issues, logs, screenshots, commits, or pull requests.
 
-   ```bash
-   git commit -m "Add detailed description of the changes"
-   ```
+## Community standards
 
-6. **Push Changes**: Push your changes to your fork:
-
-   ```bash
-   git push origin feature-name
-   ```
-
-7. **Submit a Pull Request**: Open a pull request from your branch to the main repository's branch. Include a detailed description of your changes and the problem they solve.
-
-8. **Review and Feedback**: Participate in the review process. Make any requested changes, and your contribution will be merged!
-
-### Guidelines
-
-- Ensure your code follows the existing style and conventions.
-- Include tests for any new functionality or bug fixes.
-- Write clear, concise commit messages and pull request descriptions.
-
-### Issues
-
-Feel free to report bugs or suggest enhancements by creating an issue. Be sure to include detailed information about the problem and, if possible, steps to reproduce it.
+Participation is covered by the [Code of Conduct](CODE_OF_CONDUCT.md). To report a security issue, follow the [Security Policy](.github/SECURITY.md).

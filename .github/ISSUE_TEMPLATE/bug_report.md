@@ -1,26 +1,31 @@
 ---
 name: Bug report
-about: Create a report to help us improve
-title: ''
+about: Report a reproducible problem with the research pipeline or application
+title: ""
 labels: bug
-assignees: ''
+assignees: ""
 ---
 
-**Describe the bug**
-A clear and concise description of what the bug is.
+## Summary
 
-**To Reproduce**
-Steps to reproduce the behavior:
-1. Go to '...'
-2. Click on '....'
-3. See error
+Describe what went wrong.
 
-**Expected behavior**
-A clear and concise description of what you expected to happen.
+## Steps to reproduce
 
-**Environment**
-- OS: [e.g. macOS 26.4.1, Windows 11, Ubuntu 24.04.4]
-- Version: [e.g. 1.0.0]
+1. [First step]
+2. [Second step]
+3. [Observed result]
 
-**Additional context**
-Add any other context or screenshots here.
+## Expected and actual behavior
+
+Describe what you expected and what happened instead.
+
+## Environment
+
+- Operating system:
+- Project version or commit:
+- Python, Rust, Node.js, and pnpm versions (as relevant):
+
+## Logs or screenshots
+
+Remove credentials, API keys, account addresses, and personal data before sharing logs or screenshots.

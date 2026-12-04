@@ -1,10 +1,13 @@
-Fixes #<issue_number_goes_here>
+## Summary
 
-> It's a good idea to open an issue first for discussion.
+Describe the change and the problem it solves.
 
-**Description**
-A brief summary of what this PR does and why.
+## Verification
 
-- [ ] Tests pass
-- [ ] README updated if needed
-- [ ] No breaking changes (or described below)
+- [ ] Relevant tests, lint, type checks, or builds pass.
+- [ ] Documentation reflects any changed behavior or research interpretation.
+- [ ] No downloaded datasets, credentials, API keys, or personal data are included.
+
+## Research impact
+
+Describe changes to data provenance, settlement labels, forecast eligibility, statistical interpretation, or known limitations. Write “None” when there is no research impact.
