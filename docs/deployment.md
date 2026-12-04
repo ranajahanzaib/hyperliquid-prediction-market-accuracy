@@ -1,0 +1,7 @@
+# Local deployment
+
+The supported developer path is local `uv`, pnpm and Cargo. Install dependencies with `make setup`, acquire the bounded May snapshot with `make data-sample`, then run `make normalize`, `make settlements`, `make forecasts`, `make analytics` and `make validate`. Start the API and web app separately as described in `docs/development.md`, or run `docker compose up --build` after building the local warehouse.
+
+Generated parquet and DuckDB files remain under ignored `data/`. Set `HIP4_WAREHOUSE` to the absolute path of `data/warehouse/hip4.duckdb`; set `HIP4_DATASET_REVISION` to the revision in the sample manifest. The web app proxies `/api/v1/*` requests through Next.js to the Rust API. For local development, set `API_PROXY_URL` to the API base URL if it is not `http://127.0.0.1:8080`. Docker Compose builds the web proxy target as `http://api:8080` on the internal service network; browser requests stay same-origin.
+
+`make data-full` discovers the current date-partitioned file inventory and downloads all published HIP-4 fills and one-minute candles. The verified source snapshot at revision `6b40203b4363771c26d4b1ecfda7dca92263e3d4` contains seven monthly fill files and 365 daily candle files (about 3.08 GB combined). Inspect the inventory and available disk space before acquisition. The application is intended for local research and has no authentication or production network hardening.
