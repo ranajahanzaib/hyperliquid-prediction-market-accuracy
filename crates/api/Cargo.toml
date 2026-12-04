@@ -1,0 +1,16 @@
+[package]
+name = "hip4_api"
+version = "0.1.0"
+edition = "2024"
+description = "Read-only Rust API for the Hyperliquid HIP-4 settlement research warehouse"
+license = "MIT"
+repository = "https://github.com/ranajahanzaib/hyperliquid-prediction-market-accuracy"
+readme = "README.md"
+
+[dependencies]
+axum = "0.8.9"
+chrono = { version = "0.4.45", features = ["clock", "serde"] }
+duckdb = { version = "1.20001.0", features = ["bundled", "json", "parquet"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+tokio = { version = "1.54.1", features = ["macros", "rt-multi-thread", "net", "signal"] }
